@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091343237871",
+    "project_id": "salesian-province-app-ing",
+    "storage_bucket": "salesian-province-app-ing.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091343237871:android:8105abdc0f42780e98511a",
+        "android_client_info": {
+          "package_name": "com.salesianprovince.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCngD30loymEsR5JqY7l7Xx97BL0SsIQ9Y"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
